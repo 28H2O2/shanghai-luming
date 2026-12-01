@@ -7376,5 +7376,107 @@
       ]
     ]
   }
-}
+},
+  {
+    "name": "杨树浦路",
+    "pinyin": "Yangshupu Lu",
+    "old_names": [],
+    "district": "虹口区、杨浦区",
+    "area_group": "其他",
+    "naming_type": [
+      "河道桥梁遗存"
+    ],
+    "story": "1869年，公共租界工部局从提篮桥一带向东开筑通往杨树浦港的道路，并以这条水道命名。路次年建成，后来继续向东延伸至黎平路。随着道路修通，沿江的水厂、纺织和造纸等企业陆续兴办，杨树浦逐渐成为沪东工业区的代称。抗战胜利后，受损严重的杨树浦路又经过大修和局部改善。",
+    "credibility": "已查证",
+    "sources": [
+      {
+        "title": "上海市民政局 · 地名文化漫谈：杨浦区",
+        "url": "https://mzj.sh.gov.cn/2023bsmz/20230701/8473e2899b2f485e80765a322f817b6f.html",
+        "scope": "傅林祥研究：杨树浦水道、道路命名、修筑延伸与沿江工业。"
+      },
+      {
+        "title": "杨浦时报 · 近代杨浦地区的道路建设",
+        "url": "https://yptimes.shyp.gov.cn/html/2016-12/13/content_3_2.htm",
+        "scope": "首段记载筑路、延伸及抗战胜利后的道路修复。"
+      },
+      {
+        "title": "上海市主要道路和景观区域范围界定",
+        "url": "https://www.shanghai.gov.cn/gwk/search/content/cf46474f-4259-4087-ada5-105e2ec94971",
+        "scope": "第113项列杨树浦路东大名路至黎平路。"
+      }
+    ],
+    "notes": "未找到可核实的旧路名。",
+    "location": {
+      "kind": "point",
+      "point": [
+        121.51333,
+        31.2539
+      ],
+      "description": "大连路交叉口的路网共同顶点；仅标示路口，不代表全路折线。",
+      "sources": [
+        {
+          "title": "Geofabrik · 上海 OSM 路网摘录",
+          "url": "https://download.geofabrik.de/asia/china/shanghai.html",
+          "scope": "项目底图采用 2026-11-16 摘录；以两条具名道路的共同顶点核对路口，坐标为 WGS84。"
+        }
+      ]
+    }
+  },
+  {
+    "name": "西宝兴路",
+    "pinyin": "Xibaoxing Lu",
+    "old_names": [
+      "宝兴路"
+    ],
+    "district": "虹口区、静安区",
+    "area_group": "其他",
+    "naming_type": [
+      "其他"
+    ],
+    "story": "1913年建成的宝兴路因宝山路上的宝兴里得名。它的道路名称和范围后来经历变化：1923年的《申报》已提到西宝兴路；1995年，西宝兴路南段更名，邻近的西宝兴支路也改称东宝兴支路。今天的西宝兴路连接中山北路与柳营路，处在虹口与静安的交界。",
+    "credibility": "已查证",
+    "sources": [
+      {
+        "title": "虹口区档案局 · 中共四大会址广吉里考证",
+        "url": "https://hkda.shhk.gov.cn/hkda/gzdt/20250701/ecc6902d-dc16-41f0-a014-1800e426a182.html",
+        "scope": "“广吉里的营造”记载宝兴路1913年建成及得名宝兴里。"
+      },
+      {
+        "title": "申报 · 宝兴路菜摊罢市之昨讯（1923年2月28日）",
+        "url": "https://zh.wikisource.org/zh-hans/%E7%94%B3%E5%A0%B1/1923/02/28",
+        "scope": "当时报文提及西宝兴路及宝兴里。"
+      },
+      {
+        "title": "澎湃新闻 · 上海到底有多少支路？",
+        "url": "https://www.thepaper.cn/newsDetail_forward_12517236",
+        "scope": "西（东）宝兴支路条记载1995年南段更名和现道路起讫。"
+      },
+      {
+        "title": "虹口年鉴2020 · 区域",
+        "url": "https://www.shhk.gov.cn/shhk/32f4b37d-1af4-4515-a8e6-2e6cacb19325/e7479670-e89e-4f1d-bb5c-a92df7ee03e9/%E8%99%B9%E5%8F%A3%E8%A7%84%E5%88%92%E5%B1%80.pdf",
+        "scope": "第40页列西宝兴路为虹口与静安毗连地段。"
+      },
+      {
+        "title": "Shanghai Story Map · Old street names",
+        "url": "https://shanghaistorymap.com/concessions/street-names/",
+        "scope": "旧路名表列宝兴路使用于1913年至1940年代，对应西宝兴路。"
+      }
+    ],
+    "notes": "《申报》1923年已使用西宝兴路；Shanghai Story Map 列宝兴路使用至1940年代。两者记载的范围是否相同及改名时间仍待细考。",
+    "location": {
+      "kind": "point",
+      "point": [
+        121.46334,
+        31.27217
+      ],
+      "description": "柳营路交叉口的路网共同顶点；仅标示路口，不代表全路折线。",
+      "sources": [
+        {
+          "title": "Geofabrik · 上海 OSM 路网摘录",
+          "url": "https://download.geofabrik.de/asia/china/shanghai.html",
+          "scope": "项目底图采用 2026-11-16 摘录；以两条具名道路的共同顶点核对路口，坐标为 WGS84。"
+        }
+      ]
+    }
+  }
 ]
