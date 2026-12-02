@@ -182,7 +182,13 @@ const position = roads.map(road => {
 });
 const mappedPoints=position.flatMap(pos=>pos?[pos.point,...pos.paths.flat()]:[]);
 const overviewBounds=mappedPoints.length?boundsOf(mappedPoints):mapBounds.flat();
+function frameVisible(mode) {
+  const points=visible.flatMap(i=>position[i]?[position[i].point,...position[i].paths.flat()]:[]);
+  fitPoints(points,mode,visible.length===1?.42:.22);
+}
 function collectionView(mode,point) {
+  // A filtered list should return to those roads, the same extent as “筛选结果”.
+  if(visible.length && visible.length!==roads.length){frameVisible(mode);return;}
   const [x0,y0,x1,y1]=overviewBounds;
   const center=[(x0+x1)/2,(y0+y1)/2];
   if(point){
@@ -199,8 +205,7 @@ function fitRoads() {
     collectionView('all');
     return;
   }
-  const points=visible.flatMap(i=>position[i]?[position[i].point,...position[i].paths.flat()]:[]);
-  fitPoints(points,'all',visible.length===1?.42:.22);
+  frameVisible('all');
 }
 function frameSelection(i) {
   const pos=position[i];
@@ -259,8 +264,11 @@ let loadingTiles=0, tileWindows=null;
 async function loadTile(tile) {
   tile.state='loading';
   loadingTiles++;
+  // A request that never returns would keep its loading slot. Retry only restarts failed tiles.
+  const controller=new AbortController();
+  const timer=setTimeout(()=>controller.abort(),12000);
   try {
-    const response=await fetch(tile.url);
+    const response=await fetch(tile.url,{signal:controller.signal});
     if(!response.ok) throw new Error(String(response.status));
     const rows=await response.json();
     for(const row of rows) {
@@ -272,6 +280,7 @@ async function loadTile(tile) {
   } catch {
     tile.state='failed';
   } finally {
+    clearTimeout(timer);
     loadingTiles--;
     requestTiles();
     queueDraw();
