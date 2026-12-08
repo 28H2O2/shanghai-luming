@@ -8569,4 +8569,159 @@
         1506937890
       ]
     }
+  },
+  {
+    "name": "皋兰路",
+    "pinyin": "Gaolan Lu",
+    "old_names": [
+      "高乃依路（Rue Corneille，1914年）",
+      "文安路（1943年）"
+    ],
+    "district": "黄浦区",
+    "area_group": "原法租界",
+    "naming_type": [
+      "行政区名"
+    ],
+    "story": "从瑞金二路向东走，穿过思南路，就到了复兴公园边门。皋兰路在1914年修筑，起初叫高乃依路，纪念法国剧作家皮埃尔·高乃依。1943年改称文安路，1946年又取甘肃皋兰之名，沿用至今。路上16号原是圣尼古拉斯教堂，后来开了思南书局的诗歌店。",
+    "credibility": "已查证",
+    "sources": [
+      {
+        "title": "上海图书馆 ·《上海地名志》皋兰路条",
+        "url": "https://data.library.sh.cn/entity/road/t43hdgkjri6lhuaq",
+        "scope": "核对1914年筑路、初名高乃依路、文安路旧名和1946年取甘肃皋兰之名。"
+      },
+      {
+        "title": "沈琦华 · “高乃依路”上的不了情",
+        "url": "https://paper.xinmin.cn/html/xmwb/2020-01-05/14/54215.html",
+        "scope": "《新民晚报》2020年1月5日刊载，说明高乃依的剧作家身份。该文把1943年的旧名写作“文定路”。"
+      },
+      {
+        "title": "澎湃新闻 · 从上海书展出发，来一场建筑可阅读的CityWalk",
+        "url": "https://www.thepaper.cn/newsDetail_forward_24237040",
+        "scope": "“思南书局诗歌店”一节核对现属黄浦区、皋兰路16号门牌和教堂旧址的用途。"
+      }
+    ],
+    "notes": "1943年的旧名采用《上海地名志》所载“文安路”。沈琦华在《新民晚报》写作“文定路”。",
+    "location": {
+      "kind": "line",
+      "point": [
+        121.4622545,
+        31.2190547
+      ],
+      "description": "西起瑞金二路，经思南路，东到复兴公园边门。代表点取皋兰路与思南路的交点。",
+      "sources": [
+        {
+          "title": "OpenStreetMap · 皋兰路",
+          "url": "https://www.openstreetmap.org/way/47226288",
+          "scope": "瑞金二路至思南路的具名路段及 WGS84 节点。"
+        },
+        {
+          "title": "OpenStreetMap · 皋兰路",
+          "url": "https://www.openstreetmap.org/way/438354815",
+          "scope": "思南路至复兴公园边门的具名路段及 WGS84 节点。"
+        },
+        {
+          "title": "黄浦区绿化和市容管理局 · 2023年老卢湾小三乱清除项目道路清单",
+          "url": "https://sh-gov-open-doc.oss-cn-shanghai.aliyuncs.com/1108QZ/2b18c523-6eb4-4386-ae78-2e2044c7250c.pdf#page=27",
+          "scope": "道路清单第76项，核对瑞金二路至复兴公园边门。"
+        }
+      ],
+      "way_ids": [
+        47226288,
+        438354815
+      ],
+      "paths": [
+        [
+          [
+            121.4600358,
+            31.2183567
+          ],
+          [
+            121.4622545,
+            31.2190547
+          ],
+          [
+            121.4629062,
+            31.2192715
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "name": "香山路",
+    "pinyin": "Xiangshan Lu",
+    "old_names": [
+      "莫利爱路（Rue Molière，1914年）"
+    ],
+    "district": "黄浦区",
+    "area_group": "原法租界",
+    "naming_type": [
+      "行政区名",
+      "纪念性改名"
+    ],
+    "story": "香山路最早是为法国公园（今复兴公园）修的。1914年筑成后，路名取自法国剧作家莫里哀，当时写作莫利爱路。孙中山和宋庆龄曾住在这条路上，当年的门牌是29号，也就是今天的香山路7号。1943年，这条路取孙中山故乡广东香山县的名字，改称香山路。",
+    "credibility": "已查证",
+    "sources": [
+      {
+        "title": "上海图书馆 ·《上海地名志》香山路条",
+        "url": "https://data.library.sh.cn/entity/road/mf4zeywvrg03haiy",
+        "scope": "核对1914年筑路、莫利爱路旧名、1943年以广东香山改称香山路。"
+      },
+      {
+        "title": "郑妍 · 孙中山宋庆龄在上海莫利爱路寓所文物掠影",
+        "url": "https://sswgw.org.cn/wcm.files/upload/CMSsszxw/202102/202102241054023.pdf#page=1",
+        "scope": "上海孙中山故居纪念馆郑妍撰文，首页交代1943年更名与孙中山故乡香山县的关系。"
+      },
+      {
+        "title": "文汇报 · 香山路7号：见证第一次国共合作的历史嬗变",
+        "url": "https://www.whb.cn/zhuzhan/xinwen/20180417/195466.html",
+        "scope": "核对莫利爱路为法国公园配套道路、1914年购地筑成及旧门牌29号。"
+      },
+      {
+        "title": "上海市文化和旅游局 · 重走“初心之路”",
+        "url": "https://whlyj.sh.gov.cn/wlyw/20210508/8dcf91e929154d8ab4ef97252423402d.html",
+        "scope": "“孙中山故居”一节核对现属黄浦区、今门牌香山路7号及孙中山与宋庆龄居住史。"
+      }
+    ],
+    "notes": "",
+    "location": {
+      "kind": "line",
+      "point": [
+        121.4611357,
+        31.2176667
+      ],
+      "description": "折线只画瑞金二路至思南路的 OSM 具名路段。《上海地名志》记载东至复兴公园，思南路口以东的接续通道在 OSM 未标路名。",
+      "sources": [
+        {
+          "title": "OpenStreetMap · 香山路",
+          "url": "https://www.openstreetmap.org/way/12090415",
+          "scope": "瑞金二路至思南路的具名路段及 WGS84 节点。"
+        },
+        {
+          "title": "黄浦区绿化和市容管理局 · 2023年老卢湾小三乱清除项目道路清单",
+          "url": "https://sh-gov-open-doc.oss-cn-shanghai.aliyuncs.com/1108QZ/2b18c523-6eb4-4386-ae78-2e2044c7250c.pdf#page=27",
+          "scope": "道路清单第77项，所列范围为瑞金二路至思南路。"
+        }
+      ],
+      "way_ids": [
+        12090415
+      ],
+      "paths": [
+        [
+          [
+            121.4602898,
+            31.2174587
+          ],
+          [
+            121.4611357,
+            31.2176667
+          ],
+          [
+            121.4626498,
+            31.2180455
+          ]
+        ]
+      ]
+    }
   }]
