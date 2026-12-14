@@ -10,5 +10,8 @@
     "directory": "./out",
     "html_handling": "auto-trailing-slash",
     "not_found_handling": "404-page"
-  }
+  },
+  "routes": [
+    { "pattern": "luming.28h2o2.com", "custom_domain": true }
+  ]
 }
